@@ -2,6 +2,10 @@ import { useCallback, useEffect, useReducer, useState } from 'react';
 import { Routes, Route, Navigate } from 'react-router';
 import './App.css';
 import './assets/css-reset.css';
+
+// Added this line here:
+import inventoryData from './assets/inventory.json';
+
 import AuthDialog from './features/Auth/AuthDialog';
 import Cart from './features/Cart/Cart';
 import Footer from './layout/Footer';
